@@ -2,7 +2,6 @@
 
 **Data & AI Engineer | Passionate about ML, Generative AI, and building intelligent data systems**
 
-🔗 [LinkedIn](https://www.linkedin.com/in/v-vaishnavi)  
 🔧 [GitHub Projects](https://github.com/vaishnavivisweswaraiah?tab=repositories)
 
 ---
@@ -40,17 +39,23 @@ I’m a hands-on engineer with experience in building machine learning pipelines
 
 - 🧠 [Neural Network from Scratch](https://github.com/vaishnavivisweswaraiah/Machinelearning_NeuralNetwork/tree/master) – Custom-built neural network model using only Python and NumPy, illustrating core backpropagation concepts.
 
-- 📉 [Logistic Regression from Scratch](https://github.com/vaishnavivisweswaraiah/MachineLearning_LogisticRegresion-Scratch-Python) – A pure Python implementation of logistic regression with detailed code structure and explanation.
+- 📉 [Logistic Regression from Scratch](https://github.com/vaishnavivisweswaraiah/MachineLearning_LogisticRegresion-Scratch-Python) – A pure Python implementation of logistic regression for learning purposes.
 
 - 🏡 [Housing Database Management System](https://github.com/vaishnavivisweswaraiah/Housing_DatabaseManagementSystem) – A relational database project for managing housing data and operations with SQL schema and queries.
 
 ---
 
-## 📈 GitHub Stats
+## 📊 📈 Stats & Contribution Graph
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaishnavivisweswaraiah&show_icons=true&theme=default&count_private=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavivisweswaraiah&layout=compact)
-
----
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=vaishnavivisweswaraiah&show_icons=true&count_private=true&include_all_commits=true" alt="Vaishnavi's GitHub Stats" />
+    </td>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavivisweswaraiah&layout=compact" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 > *Exploring the edge of data, intelligence, and automation — one project at a time.*
