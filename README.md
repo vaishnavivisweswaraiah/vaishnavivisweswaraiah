@@ -21,7 +21,7 @@ I’m a hands-on engineer with experience in building machine learning pipelines
 
 - **Languages:** Python, SQL, PySpark, Java  
 - **ML & NLP:** Scikit-learn, TensorFlow/Keras, NLTK, spaCy, BERT  
-- **GenAI:** LangChain, LlamaIndex, Prompt Engineering, Vector DBs  
+- **GenAI:** LangChain, LlamaIndex, Prompt Engineering, Vector DB, RAG, Agents
 - **Cloud Platforms:** AWS, Azure, Databricks  
 
 ---
@@ -43,6 +43,12 @@ I’m a hands-on engineer with experience in building machine learning pipelines
 
 - 🏡 [Housing Database Management System](https://github.com/vaishnavivisweswaraiah/Housing_DatabaseManagementSystem) – A relational database project for managing housing data and operations with SQL schema and queries.
 
+_If you like or found any of the projects in this repository helpful, please give them a ⭐️ to show your support!_
+
+### How to Get Involved
+
+If you'd like to contribute or try out any project, just fork the repository or clone it to your machine. Pull requests and feedback are always welcome!
+
 ---
 
 ## 📊 📈 Stats & Contribution Graph
@@ -57,5 +63,4 @@ I’m a hands-on engineer with experience in building machine learning pipelines
     </td>
   </tr>
 </table>
-
-> *Exploring the edge of data, intelligence, and automation — one project at a time.*
+ 
