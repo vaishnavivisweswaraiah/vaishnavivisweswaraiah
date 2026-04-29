@@ -27,6 +27,9 @@ I’m a hands-on engineer with experience in building machine learning pipelines
 ---
 ## 📌 Featured Projects
 
+
+- 🏥 [ProviderInfo Agent](https://github.com/vaishnavivisweswaraiah/agent-driven-provider-information-extractor) – AI-powered agent that autonomously gathers and structures comprehensive healthcare provider data from public web sources using LLMs and web automation.
+
 - 🩺 [PlanFinder AI](https://github.com/vaishnavivisweswaraiah/genai-healthinsurance-rate-finder-agent) – Chat-based web app to instantly find and compare U.S. health insurance plan rates using Streamlit, LangChain, and OpenAI.
 
 - 🧾 [SQLGen: Natural Language to SQL](https://github.com/vaishnavivisweswaraiah/text2sql_gen_ai_application) – Streamlit-powered GenAI tool to generate SQL queries and explore schemas on Databricks using natural language.
